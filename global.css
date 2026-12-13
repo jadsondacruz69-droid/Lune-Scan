@@ -1,0 +1,66 @@
+:root {
+  --bg: #0b0614;
+  --purple: #4c1d95;
+  --lilac: #c4b5fd;
+  --white: #ffffff;
+  --muted: #a89cc4;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.splash {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+  background: radial-gradient(circle at 50% 20%, var(--purple) 0%, var(--bg) 60%);
+  animation: fade 0.8s ease both;
+}
+
+.brand {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.slogan {
+  color: var(--lilac);
+  font-size: 1.05rem;
+}
+
+.soon {
+  color: var(--muted);
+  margin-top: 16px;
+  font-size: 0.9rem;
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
